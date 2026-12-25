@@ -1,0 +1,20 @@
+{
+  "grand_orbits_total": 120056587,
+  "grand_raw_sets_total": 6690953379,
+  "layer_count": 28,
+  "new_orbits_total": 112982990,
+  "new_raw_sets_total": 6365578864,
+  "p47_baseline_orbits": 7073597,
+  "p47_baseline_raw_sets": 325374515,
+  "p47_k9_orbits": 23950355,
+  "p47_k9_raw_sets": 1101716330,
+  "p47_total_orbits": 31023952,
+  "p47_total_raw_sets": 1427090845,
+  "p59_total_orbits": 39017476,
+  "p59_total_raw_sets": 2262985711,
+  "p61_total_orbits": 50015159,
+  "p61_total_raw_sets": 3000876823,
+  "sample_witness_count": 14,
+  "script_sha256": "552a1538f164b0cbd36539e9bfc2758974069eead6e3314648f20eb3d7754a32",
+  "witnesses_sha256": "d12f599cbbbc5a0b6268ba48a9c79c54e3a907b55993ed8050b7b1c4dd034c57"
+}
