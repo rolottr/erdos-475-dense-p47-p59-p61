@@ -2,14 +2,14 @@
 
 [Erdős Problem #475](https://www.erdosproblems.com/475) (Graham's rearrangement conjecture) asks whether, for every prime $p$ and every nonempty subset $A \subseteq \mathbb{F}_p \setminus \{0\}$, there exists an ordering $A = (a_1, \dots, a_t)$ such that all nonempty partial sums $s_m = \sum_{j=1}^m a_j \pmod p$ ($1 \le m \le t$) are pairwise distinct. The empty partial sum is excluded (matching `Erdos475.ValidOrdering` in `FormalConjectures/ErdosProblems/475.lean`), so an intermediate or total partial sum may be $0$.
 
-The general conjecture remains **open** (decidable, following Pham–Sauermann 2026). This repository provides a **100% deterministic, dual-verified computational certification** covering **<!-- const:grand_orbits_total -->120056587<!-- /const -->** multiplicative orbits (**<!-- const:grand_raw_sets_total -->6690953379<!-- /const -->** distinct subsets across <!-- const:layer_count -->28<!-- /const --> layers), including **<!-- const:new_orbits_total -->112982990<!-- /const -->** strictly new orbits (**<!-- const:new_raw_sets_total -->6365578864<!-- /const -->** subsets) beyond the verified December 2026 frontier:
+The general conjecture remains **open** (decidable, following Pham–Sauermann 2026). This repository provides a **100% deterministic, dual-verified computational certification** covering **<!-- const:grand_orbits_total -->120056587<!-- /const -->** multiplicative orbits (**<!-- const:grand_raw_sets_total -->6690953379<!-- /const -->** distinct subsets across <!-- const:layer_count -->28<!-- /const --> layers), including **<!-- const:new_orbits_total -->112982990<!-- /const -->** orbits (**<!-- const:new_raw_sets_total -->6365578864<!-- /const -->** subsets) beyond the earlier verified $p = 47$ ($k \le 8$) and $p = 53$ dense-layer baselines. **Prior-work note:** an Erdős Problem a Day submission received on 25 December 2026 also claims all of $p = 61$.
 
 ## Headline Results
 
 1. **Baseline match ($p = 47$, $38 \le |A| \le 46$, $k = 0\text{–}8$ omissions):** Reproduces the verified orbit and raw-set counts of Josep Tormo Costa (`z66cvq`, 22 Dec 2026) identically: **<!-- const:p47_baseline_orbits -->7073597<!-- /const -->** orbits covering **<!-- const:p47_baseline_raw_sets -->325374515<!-- /const -->** subsets.
 2. **New deep layer at $p = 47$, $|A| = 37$ ($k = 9$ omissions):** Certifies every 37-element subset of $\mathbb{F}_{47}^\times$ (**<!-- const:p47_k9_orbits -->23950355<!-- /const -->** orbits covering **<!-- const:p47_k9_raw_sets -->1101716330<!-- /const -->** subsets, extending $p = 47$ to **<!-- const:p47_total_orbits -->31023952<!-- /const -->** orbits / **<!-- const:p47_total_raw_sets -->1427090845<!-- /const -->** subsets — the first 9-omission layer certified for any prime $p \ge 47$).
-3. **New prime $p = 59$, $50 \le |A| \le 58$ ($k = 0\text{–}8$ omissions):** Certifies **<!-- const:p59_total_orbits -->39017476<!-- /const -->** orbits covering **<!-- const:p59_total_raw_sets -->2262985711<!-- /const -->** subsets (strictly beyond the $p = 53$ dense-layer frontier `s5rq2u`).
-4. **New prime $p = 61$, $52 \le |A| \le 60$ ($k = 0\text{–}8$ omissions):** Certifies **<!-- const:p61_total_orbits -->50015159<!-- /const -->** orbits covering **<!-- const:p61_total_raw_sets -->3000876823<!-- /const -->** subsets (second new prime strictly beyond $p = 53$).
+3. **New prime $p = 59$, $50 \le |A| \le 58$ ($k = 0\text{–}8$ omissions):** Certifies **<!-- const:p59_total_orbits -->39017476<!-- /const -->** orbits covering **<!-- const:p59_total_raw_sets -->2262985711<!-- /const -->** subsets (strictly beyond the $p = 53$ dense-layer baseline `s5rq2u`).
+4. **Prime $p = 61$, $52 \le |A| \le 60$ ($k = 0\text{–}8$ omissions):** Certifies **<!-- const:p61_total_orbits -->50015159<!-- /const -->** orbits covering **<!-- const:p61_total_raw_sets -->3000876823<!-- /const -->** subsets (note: an Erdős Problem a Day submission received on 25 December 2026 also claims all of $p = 61$).
 
 Canonical manifest digest (`witnesses.json`, including <!-- const:sample_witness_count -->14<!-- /const --> concrete high-layer and zero-sum explicit orderings): `<!-- const:witnesses_sha256 -->d12f599cbbbc5a0b6268ba48a9c79c54e3a907b55993ed8050b7b1c4dd034c57<!-- /const -->`.
 
@@ -24,9 +24,9 @@ Canonical manifest digest (`witnesses.json`, including <!-- const:sample_witness
 | **59** | **2** | **7** | **51** | **5,184,036** | **300,674,088** | **New ($p=59$)** | `791b07650279406a...` |
 | **59** | **2** | **8** | **50** | **33,048,639** | **1,916,797,311** | **New ($p=59$)** | `f94fe19814fe1726...` |
 | 61 | 2 | 0–5 | 55–60 | 99,764 | 5,985,198 | Covered by `k <= 5` | see `witnesses.json` |
-| **61** | **2** | **6** | **54** | **834,472** | **50,063,860** | **New ($p=61$)** | `dcea37cb1fce8210...` |
-| **61** | **2** | **7** | **53** | **6,436,782** | **386,206,920** | **New ($p=61$)** | `d42f45b14bf20fe4...` |
-| **61** | **2** | **8** | **52** | **42,644,141** | **2,558,620,845** | **New ($p=61$)** | `b2fa886c78f714aa...` |
+| **61** | **2** | **6** | **54** | **834,472** | **50,063,860** | **Verified ($p=61$; see note)** | `dcea37cb1fce8210...` |
+| **61** | **2** | **7** | **53** | **6,436,782** | **386,206,920** | **Verified ($p=61$; see note)** | `d42f45b14bf20fe4...` |
+| **61** | **2** | **8** | **52** | **42,644,141** | **2,558,620,845** | **Verified ($p=61$; see note)** | `b2fa886c78f714aa...` |
 
 All 28 full 64-character SHA-256 stream digests are recorded in `witnesses.json` and reproduce bit-for-bit identically on both Linux x86_64 (`gcc`) and macOS ARM64 (`clang`).
 
@@ -67,7 +67,7 @@ for k in 6 7 8; do /tmp/solve475 61 $k 1 | /tmp/verify475_stream 61 $k; done
 Prior work and live frontier checked on 25 December 2026:
 - Erdős Problem #475: [erdosproblems.com/475](https://www.erdosproblems.com/475), [erdosproblemaday.com/problem/475](https://erdosproblemaday.com/problem/475), `FormalConjectures/ErdosProblems/475.lean`.
 - Literature: Bode & Harborth (2005, $|A| \ge p - 2$), Hicks, Ollis & Schmitt (2018, $|A| = p - 3$), Costa & Pellegrini (2020, $|A| \le 12$), Kravitz (2024), Bedert & Kravitz (2024), Pham & Sauermann (arXiv:2602.15797, all sufficiently large primes), Costa, Della Fiore, Fontana & Vena (arXiv:2603.20961, $|A| \le 20$).
-- December 2026 EPAD verified computational/Lean milestones: `g3xmhq` ($p \le 43$), Josep Tormo Costa (`z66cvq`: $p = 47, 38 \le |A| \le 46$; `s5rq2u`: $p = 53, 44 \le |A| \le 52$; `hx29xm`: $k = 3, 4$), Adrián González Mesa (`bw8ege`: $k = 5$ omissions for all primes $p \ge 7$).
+- December 2026 EPAD computational/Lean milestones: `g3xmhq` ($p \le 43$), Josep Tormo Costa (`z66cvq`: $p = 47, 38 \le |A| \le 46$; `s5rq2u`: $p = 53, 44 \le |A| \le 52$; `hx29xm`: $k = 3, 4$), Adrián González Mesa (`bw8ege`: $k = 5$ omissions for all primes $p \ge 7$), and a separate EPAD submission received on 25 December 2026 claiming all of $p = 61$.
 
 ## Provenance & Scope
 
