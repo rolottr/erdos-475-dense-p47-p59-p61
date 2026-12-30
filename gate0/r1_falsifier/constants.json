@@ -1,0 +1,21 @@
+{
+  "constants": {
+    "cap23": "929054117",
+    "gcd_n10": "12",
+    "gcd_n9": "2",
+    "gcd_seq_2_to_10": "1, 1, 1, 1, 4, 28, 6, 2, 12",
+    "p11_min_cyc": "12, 14, 120, 274",
+    "p11_rank_def_checked": "34",
+    "p_minus_4_orbits": "163",
+    "p_minus_4_primes": "21",
+    "replacement_checked": "956",
+    "sym_cap22": "534145",
+    "sym_formula_checked": "396",
+    "u3_cap23": "2090069"
+  },
+  "inputs": {
+    "p_minus_4_u3_witnesses.tsv": "b84cb8ca427a36c3d69833eaf27d21184eba081ac44a1ca7e420d47be1c80bbf"
+  },
+  "script": "verify_475_r1_falsifier.py",
+  "script_sha256": "2a570f10d7ba8d60cd972dbd08448e737c0ac882651f94029cd92bf654fc69fd"
+}

@@ -1,0 +1,28 @@
+{
+  "constants": {
+    "base": "5206",
+    "blocked": "2158",
+    "cap23": "929054117",
+    "central": "206",
+    "deletions": "3520",
+    "gcd_list": "1, 1, 1, 1, 4, 28, 6",
+    "gram": "15195",
+    "height": "562",
+    "long_center": "32",
+    "nullity_one": "439",
+    "orbits": "1066",
+    "orders": "5798",
+    "prefixes": "2278",
+    "prime_count": "19",
+    "rigid": "439",
+    "splits": "7040",
+    "symmetric": "120"
+  },
+  "inputs": {
+    "orders.tsv": "b1c0628337326b08d06606d9a3b0a593b5dee27a0d651797345570156c21e286",
+    "search.cpp": "007c17991a695986bfa9e9c00b68e4bb0c3f45d05d14223846f05ebd700af116",
+    "small.tsv": "91e6fb2363e8fb081b05786061323caa73de6751714e84e38085871ddc079874"
+  },
+  "script": "verify_475_r1.py",
+  "script_sha256": "7e20d1a728998d37f5804db7a3944d5c3d75770e081c0469a98e27532195f167"
+}

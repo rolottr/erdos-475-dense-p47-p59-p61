@@ -1,0 +1,12 @@
+{
+  "exit_code": 0,
+  "mem_limit": "2G",
+  "script": "verify_475_r1_falsifier.py",
+  "script_sha256": "2a570f10d7ba8d60cd972dbd08448e737c0ac882651f94029cd92bf654fc69fd",
+  "status": "pass",
+  "stdout_bytes": 426,
+  "stdout_sha256": "1194cdbf23e6836b356fadfc593519321a2d0755321034d458da4a831369e8f5",
+  "timed_out": false,
+  "timeout_seconds": 10.0,
+  "wall_seconds": 0.12
+}

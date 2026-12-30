@@ -1,0 +1,16 @@
+{
+  "constants": {
+    "P2_COMP_P101_T93": "42",
+    "P2_COMP_P101_T95": "90",
+    "P2_COMP_P29": "8",
+    "P5_MOMENT_BARRIER_T": "1.992638",
+    "P5_MOMENT_BARRIER_TE1": "2.008618",
+    "P7_K4_SUPPORTS": "11",
+    "P7_P23_D14_F2_RANK": "1717",
+    "P7_P23_D15_F2_RANK": "3218",
+    "P7_P23_K8_SUPPORTS": "6887",
+    "WAVE1_PRIMES": "19"
+  },
+  "script": "verify_475_camp22.py",
+  "script_sha256": "94aca816ead198d92cff08b1988a7966b7e02e6d345055c4422fa506deb38712"
+}

@@ -1,0 +1,15 @@
+{
+  "constants": {
+    "adaptive": "2701",
+    "fixed": "492",
+    "lower14": "1717",
+    "lower15": "3218",
+    "size4": "11",
+    "size5": "42",
+    "size6": "156",
+    "supports": "6887",
+    "words": "8024"
+  },
+  "script": "verify.py",
+  "script_sha256": "3296243eee109a229e6b0a4c81d6fa0b1d066f1f9b9291d7d5af9a97ae7fd998"
+}

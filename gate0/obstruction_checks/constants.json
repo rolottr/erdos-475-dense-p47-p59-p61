@@ -1,0 +1,11 @@
+{
+  "constants": {
+    "D": "3145728",
+    "bits": "20971520",
+    "exponent": "2909307767095296",
+    "trials19": "158",
+    "trials37": "379322"
+  },
+  "script": "verify.py",
+  "script_sha256": "b59d6ad69397fa6f54c02c1d1ee4d9de06206a979a7f777790e7feac3091f361"
+}

@@ -1,0 +1,9 @@
+{
+  "constants": {
+    "baseline_ceiling": "1992639",
+    "lower_floor": "2008618",
+    "scale": "1000000"
+  },
+  "script": "verify.py",
+  "script_sha256": "a4e975b19178c5ec2a2fc4833b47ea5bd5e40448f312e9b0765d86ff27abf068"
+}

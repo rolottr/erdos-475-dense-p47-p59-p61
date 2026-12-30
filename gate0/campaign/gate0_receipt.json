@@ -1,0 +1,12 @@
+{
+  "exit_code": 0,
+  "mem_limit": "2G",
+  "script": "verify_475_camp22.py",
+  "script_sha256": "94aca816ead198d92cff08b1988a7966b7e02e6d345055c4422fa506deb38712",
+  "status": "pass",
+  "stdout_bytes": 189,
+  "stdout_sha256": "0fb5ab0f1c220c7fd61244dd9d5bd8a3208d0108935106f091d0e9b0d39475fc",
+  "timed_out": false,
+  "timeout_seconds": 10.0,
+  "wall_seconds": 0.225
+}

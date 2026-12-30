@@ -1,0 +1,12 @@
+{
+  "constants": {
+    "gap": "30860",
+    "good": "160928",
+    "long_words": "32449872",
+    "masks": "6705",
+    "total": "352716",
+    "words": "1260"
+  },
+  "script": "verify.py",
+  "script_sha256": "ee42a2f81bd04e135d5726206523ed382035a59b9a941d25428329138328e635"
+}
